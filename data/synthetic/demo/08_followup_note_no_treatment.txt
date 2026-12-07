@@ -1,0 +1,6 @@
+Test Family Medicine - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: T-1100
+Date of Service: 05/05/2026
+Provider: Test Family Medicine
+Diagnosis: post-traumatic headache

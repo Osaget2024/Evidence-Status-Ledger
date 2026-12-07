@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: K-2007
+Date of Service: 03/23/2026
+Provider: Example Imaging Center
+Total Billed: $3,619.50

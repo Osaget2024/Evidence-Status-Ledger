@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: K-2005
+Date of Service: 03/09/2026
+Provider: Placeholder Pain Management
+Total Billed: $1,233.75

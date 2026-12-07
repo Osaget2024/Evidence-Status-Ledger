@@ -1,0 +1,6 @@
+Mock Neurology Clinic - Clinic Note
+Visit No: N-4001
+Date of Service: 02/11/2026
+Provider: Mock Neurology Clinic
+Diagnosis: tension headache
+Treatment: rest; hydration

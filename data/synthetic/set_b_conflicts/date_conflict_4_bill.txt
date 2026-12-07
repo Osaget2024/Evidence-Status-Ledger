@@ -1,0 +1,6 @@
+Mock Neurology Clinic - Billing Statement
+Invoice: K-2004
+Date of Service: 03/04/2026
+Provider: Mock Neurology Clinic
+Services: office visit and evaluation
+Total Charges: $1,725.50

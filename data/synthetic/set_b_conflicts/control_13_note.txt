@@ -1,0 +1,7 @@
+Example Imaging Center - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: K-2013
+Date of Service: 05/04/2026
+Provider: Example Imaging Center
+Diagnosis: thoracic back pain; cervical sprain
+Treatment: X-ray series; MRI lumbar spine

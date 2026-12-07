@@ -1,0 +1,471 @@
+{
+  "description": "FR-01/FR-02/FR-12: 20 synthetic documents with hand-labelled facts",
+  "docs": {
+    "bill_00_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-01-05"
+        ],
+        [
+          "provider",
+          "Sample Orthopedics"
+        ],
+        [
+          "treatment",
+          "office visit and evaluation"
+        ],
+        [
+          "amount",
+          "2276.50"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_01_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-01-14"
+        ],
+        [
+          "provider",
+          "Example Imaging Center"
+        ],
+        [
+          "amount",
+          "1962.75"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_02_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-01-23"
+        ],
+        [
+          "provider",
+          "Demo Physical Therapy"
+        ],
+        [
+          "treatment",
+          "office visit and evaluation"
+        ],
+        [
+          "amount",
+          "1080.50"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_03_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-01"
+        ],
+        [
+          "provider",
+          "Test Family Medicine"
+        ],
+        [
+          "amount",
+          "1247.00"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_04_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-10"
+        ],
+        [
+          "provider",
+          "Mock Neurology Clinic"
+        ],
+        [
+          "treatment",
+          "office visit and evaluation"
+        ],
+        [
+          "amount",
+          "438.75"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_05_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-19"
+        ],
+        [
+          "provider",
+          "Placeholder Pain Management"
+        ],
+        [
+          "amount",
+          "763.25"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_06_A.txt": {
+      "expected_abstain": [
+        "amount"
+      ],
+      "facts": [
+        [
+          "date",
+          "2026-02-28"
+        ],
+        [
+          "provider",
+          "Sample Orthopedics"
+        ],
+        [
+          "treatment",
+          "office visit and evaluation"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "bill_07_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-03-09"
+        ],
+        [
+          "provider",
+          "Example Imaging Center"
+        ],
+        [
+          "amount",
+          "1132.50"
+        ]
+      ],
+      "kind": "bill"
+    },
+    "note_00_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-01-05"
+        ],
+        [
+          "provider",
+          "Sample Orthopedics"
+        ],
+        [
+          "diagnosis",
+          "whiplash-associated disorder"
+        ],
+        [
+          "diagnosis",
+          "cervical sprain"
+        ],
+        [
+          "treatment",
+          "X-ray series"
+        ],
+        [
+          "treatment",
+          "MRI lumbar spine"
+        ],
+        [
+          "follow_up",
+          "2026-02-02"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_01_A.txt": {
+      "expected_abstain": [
+        "treatment"
+      ],
+      "facts": [
+        [
+          "date",
+          "2026-01-14"
+        ],
+        [
+          "provider",
+          "Example Imaging Center"
+        ],
+        [
+          "diagnosis",
+          "whiplash-associated disorder"
+        ],
+        [
+          "diagnosis",
+          "thoracic back pain"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_02_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-01-23"
+        ],
+        [
+          "provider",
+          "Demo Physical Therapy"
+        ],
+        [
+          "diagnosis",
+          "thoracic back pain"
+        ],
+        [
+          "diagnosis",
+          "cervical sprain"
+        ],
+        [
+          "treatment",
+          "trigger point injection"
+        ],
+        [
+          "treatment",
+          "cervical collar"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_03_A.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-01"
+        ],
+        [
+          "provider",
+          "Test Family Medicine"
+        ],
+        [
+          "diagnosis",
+          "post-traumatic headache"
+        ],
+        [
+          "diagnosis",
+          "whiplash-associated disorder"
+        ],
+        [
+          "treatment",
+          "MRI lumbar spine"
+        ],
+        [
+          "treatment",
+          "cervical collar"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_04_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-10"
+        ],
+        [
+          "provider",
+          "Mock Neurology Clinic"
+        ],
+        [
+          "diagnosis",
+          "whiplash-associated disorder"
+        ],
+        [
+          "diagnosis",
+          "cervical sprain"
+        ],
+        [
+          "treatment",
+          "home exercise program"
+        ],
+        [
+          "treatment",
+          "X-ray series"
+        ],
+        [
+          "follow_up",
+          "2026-03-10"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_05_B.txt": {
+      "expected_abstain": [
+        "diagnosis"
+      ],
+      "facts": [
+        [
+          "date",
+          "2026-02-19"
+        ],
+        [
+          "provider",
+          "Placeholder Pain Management"
+        ],
+        [
+          "treatment",
+          "home exercise program"
+        ],
+        [
+          "treatment",
+          "physical therapy 2x weekly"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_06_B.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-02-28"
+        ],
+        [
+          "provider",
+          "Sample Orthopedics"
+        ],
+        [
+          "diagnosis",
+          "cervical sprain"
+        ],
+        [
+          "diagnosis",
+          "lumbar strain"
+        ],
+        [
+          "treatment",
+          "physical therapy 2x weekly"
+        ],
+        [
+          "treatment",
+          "trigger point injection"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_07_C.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-03-09"
+        ],
+        [
+          "provider",
+          "Example Imaging Center"
+        ],
+        [
+          "diagnosis",
+          "contusion of left knee"
+        ],
+        [
+          "treatment",
+          "ibuprofen 600 mg"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_08_C.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-03-18"
+        ],
+        [
+          "provider",
+          "Demo Physical Therapy"
+        ],
+        [
+          "diagnosis",
+          "right shoulder sprain"
+        ],
+        [
+          "treatment",
+          "physical therapy 2x weekly"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_09_C.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-03-27"
+        ],
+        [
+          "provider",
+          "Test Family Medicine"
+        ],
+        [
+          "diagnosis",
+          "thoracic back pain"
+        ],
+        [
+          "treatment",
+          "MRI lumbar spine"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_10_D.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-04-05"
+        ],
+        [
+          "provider",
+          "Mock Neurology Clinic"
+        ],
+        [
+          "diagnosis",
+          "right shoulder sprain"
+        ]
+      ],
+      "kind": "note"
+    },
+    "note_11_D.txt": {
+      "expected_abstain": [],
+      "facts": [
+        [
+          "date",
+          "2026-04-14"
+        ],
+        [
+          "provider",
+          "Placeholder Pain Management"
+        ],
+        [
+          "diagnosis",
+          "contusion of left knee"
+        ]
+      ],
+      "kind": "note"
+    }
+  }
+}

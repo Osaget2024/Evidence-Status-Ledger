@@ -1,0 +1,8 @@
+Sample Orthopedics - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: V-2000
+Date of Service: 01/05/2026
+Provider: Sample Orthopedics
+Diagnosis: whiplash-associated disorder; cervical sprain
+Treatment: X-ray series; MRI lumbar spine
+Follow-up: 02/02/2026

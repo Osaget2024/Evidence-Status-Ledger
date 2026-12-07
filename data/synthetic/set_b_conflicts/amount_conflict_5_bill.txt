@@ -1,0 +1,6 @@
+Placeholder Pain Management - Billing Statement
+Invoice: K-2005
+Date of Service: 03/09/2026
+Provider: Placeholder Pain Management
+Services: office visit and evaluation
+Total Charges: $1,108.25

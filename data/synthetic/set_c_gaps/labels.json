@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-01",
+  "controls": [
+    {
+      "doc": "ctrl_0_note.txt",
+      "follow_up": "2026-05-28"
+    },
+    {
+      "doc": "ctrl_1_note.txt",
+      "follow_up": "2026-06-17"
+    }
+  ],
+  "description": "FR-07: 3 seeded gaps and 2 controls; evaluate with as_of = 2026-12-01",
+  "expected_gaps": [
+    {
+      "doc": "gap_0_note.txt",
+      "follow_up": "2026-03-29"
+    },
+    {
+      "doc": "gap_1_note.txt",
+      "follow_up": "2026-04-18"
+    },
+    {
+      "doc": "gap_2_note.txt",
+      "follow_up": "2026-05-08"
+    }
+  ]
+}

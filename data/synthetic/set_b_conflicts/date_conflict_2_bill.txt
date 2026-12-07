@@ -1,0 +1,6 @@
+Demo Physical Therapy - Billing Statement
+Invoice: K-2002
+Date of Service: 02/18/2026
+Provider: Demo Physical Therapy
+Services: office visit and evaluation
+Total Charges: $2,572.25

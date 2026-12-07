@@ -1,0 +1,7 @@
+Demo Physical Therapy - Clinic Note
+Patient: SAMPLE PATIENT C
+Visit No: V-2002
+Date of Service: 2026-01-23
+Provider: Demo Physical Therapy
+Diagnosis: thoracic back pain; cervical sprain
+Treatment: trigger point injection; cervical collar

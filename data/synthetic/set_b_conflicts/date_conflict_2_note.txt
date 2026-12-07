@@ -1,0 +1,7 @@
+Demo Physical Therapy - Clinic Note
+Patient: SAMPLE PATIENT C
+Visit No: K-2002
+Date of Service: 02/16/2026
+Provider: Demo Physical Therapy
+Diagnosis: contusion of left knee; whiplash-associated disorder
+Treatment: MRI lumbar spine; ibuprofen 600 mg

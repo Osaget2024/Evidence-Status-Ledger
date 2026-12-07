@@ -1,0 +1,8 @@
+Mock Neurology Clinic Visit Summary
+Patient: SAMPLE PATIENT B
+Encounter No: V-2004
+Visit Date: 02/10/2026
+Facility: Mock Neurology Clinic
+Assessment: whiplash-associated disorder; cervical sprain
+Plan: home exercise program; X-ray series
+Return Visit: 03/10/2026

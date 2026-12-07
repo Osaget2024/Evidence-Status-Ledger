@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: K-2006
+Date of Service: 03/16/2026
+Provider: Sample Orthopedics
+Total Billed: $3,251.50

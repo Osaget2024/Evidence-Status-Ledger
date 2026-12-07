@@ -1,0 +1,7 @@
+Example Imaging Center - MRI Report
+Patient: SAMPLE PATIENT A
+Reference: I-5500
+Date of Service: 03/10/2026
+Provider: Example Imaging Center
+Procedure: MRI lumbar spine
+Impression: L4-L5 disc bulge; no fracture

@@ -1,0 +1,5 @@
+Demo Physical Therapy - Progress Note
+Visit No: V-2008
+SAMPLE PATIENT C was seen at Demo Physical Therapy on March 18, 2026 for evaluation of pain after a motor vehicle collision.
+Diagnosed with right shoulder sprain.
+Treated with physical therapy 2x weekly.

@@ -1,0 +1,7 @@
+Placeholder Pain Management - Clinic Note
+Patient: SAMPLE PATIENT C
+Visit No: K-2011
+Date of Service: 04/20/2026
+Provider: Placeholder Pain Management
+Diagnosis: thoracic back pain; lumbar strain
+Treatment: home exercise program; cervical collar

@@ -1,0 +1,8 @@
+Mock Neurology Clinic - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: H-2004
+Date of Service: 05/20/2026
+Provider: Mock Neurology Clinic
+Diagnosis: lumbar strain; right shoulder sprain
+Treatment: MRI lumbar spine; trigger point injection
+Follow-up: 06/17/2026

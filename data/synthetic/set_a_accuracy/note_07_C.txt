@@ -1,0 +1,5 @@
+Example Imaging Center - Progress Note
+Visit No: V-2007
+SAMPLE PATIENT B was seen at Example Imaging Center on March 9, 2026 for evaluation of pain after a motor vehicle collision.
+Diagnosed with contusion of left knee.
+Treated with ibuprofen 600 mg.

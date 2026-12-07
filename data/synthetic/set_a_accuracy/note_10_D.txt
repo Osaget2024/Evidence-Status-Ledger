@@ -1,0 +1,4 @@
+Mock Neurology Clinic Visit Summary
+Ref: V-2010
+The patient attended Mock Neurology Clinic on 04/05/2026 complaining of back pain.
+Imp: right shoulder sprain

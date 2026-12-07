@@ -1,0 +1,6 @@
+Mock Neurology Clinic
+Itemized Statement
+Statement No: K-2010
+DOS: 04/13/2026
+Facility: Mock Neurology Clinic
+Amount Billed: USD 1,156.50

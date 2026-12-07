@@ -1,0 +1,6 @@
+Sample Orthopedics - Billing Statement
+Invoice: V-2000
+Date of Service: 01/05/2026
+Provider: Sample Orthopedics
+Services: office visit and evaluation
+Total Charges: $2,276.50

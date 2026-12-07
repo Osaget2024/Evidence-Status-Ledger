@@ -1,0 +1,7 @@
+Test Family Medicine - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: V-2003
+Date of Service: 02/01/2026
+Provider: Test Family Medicine
+Diagnosis: post-traumatic headache; whiplash-associated disorder
+Treatment: MRI lumbar spine; cervical collar

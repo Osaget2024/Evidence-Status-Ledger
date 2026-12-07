@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: K-2008
+Date of Service: 03/30/2026
+Provider: Demo Physical Therapy
+Total Billed: $3,974.50

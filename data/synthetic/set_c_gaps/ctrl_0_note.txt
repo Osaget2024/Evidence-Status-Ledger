@@ -1,0 +1,8 @@
+Test Family Medicine - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: H-2003
+Date of Service: 04/30/2026
+Provider: Test Family Medicine
+Diagnosis: thoracic back pain; right shoulder sprain
+Treatment: trigger point injection; X-ray series
+Follow-up: 05/28/2026

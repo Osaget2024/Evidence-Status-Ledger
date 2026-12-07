@@ -1,0 +1,5 @@
+Test Family Medicine - Progress Note
+Visit No: V-2009
+SAMPLE PATIENT A was seen at Test Family Medicine on March 27, 2026 for evaluation of pain after a motor vehicle collision.
+Diagnosed with thoracic back pain.
+Treated with MRI lumbar spine.

@@ -1,0 +1,9 @@
+Example Imaging Center - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: S-2001
+Date of Service: 05/13/2026
+Provider: Example Imaging Center
+Diagnosis: thoracic back pain; lum8ar strain
+Treatment: home exercise program; physical therapy 2x weekly
+
+[scanned page - low confidence]

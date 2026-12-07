@@ -1,0 +1,7 @@
+Sample Orthopedics Visit Summary
+Patient: SAMPLE PATIENT A
+Encounter No: V-2006
+Visit Date: 2026-02-28
+Facility: Sample Orthopedics
+Assessment: cervical sprain; lumbar strain
+Plan: physical therapy 2x weekly; trigger point injection

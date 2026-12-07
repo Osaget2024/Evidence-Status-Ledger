@@ -1,0 +1,7 @@
+Example Imaging Center - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: K-2001
+Date of Service: 02/09/2026
+Provider: Example Imaging Center
+Diagnosis: whiplash-associated disorder; post-traumatic headache
+Treatment: MRI lumbar spine; trigger point injection

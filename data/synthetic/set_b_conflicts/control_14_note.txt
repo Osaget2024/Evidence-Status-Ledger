@@ -1,0 +1,7 @@
+Demo Physical Therapy - Clinic Note
+Patient: SAMPLE PATIENT C
+Visit No: K-2014
+Date of Service: 05/11/2026
+Provider: Demo Physical Therapy
+Diagnosis: thoracic back pain; lumbar strain
+Treatment: cervical collar; home exercise program

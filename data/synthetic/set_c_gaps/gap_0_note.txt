@@ -1,0 +1,8 @@
+Sample Orthopedics - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: G-2000
+Date of Service: 03/01/2026
+Provider: Sample Orthopedics
+Diagnosis: cervical sprain; thoracic back pain
+Treatment: trigger point injection; MRI lumbar spine
+Follow-up: 03/29/2026

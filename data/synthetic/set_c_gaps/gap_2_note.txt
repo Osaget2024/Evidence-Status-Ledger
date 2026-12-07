@@ -1,0 +1,8 @@
+Demo Physical Therapy - Clinic Note
+Patient: SAMPLE PATIENT C
+Visit No: G-2002
+Date of Service: 04/10/2026
+Provider: Demo Physical Therapy
+Diagnosis: lumbar strain; thoracic back pain
+Treatment: ibuprofen 600 mg; physical therapy 2x weekly
+Follow-up: 05/08/2026

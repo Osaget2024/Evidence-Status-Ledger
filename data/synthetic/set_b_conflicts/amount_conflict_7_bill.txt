@@ -1,0 +1,6 @@
+Example Imaging Center - Billing Statement
+Invoice: K-2007
+Date of Service: 03/23/2026
+Provider: Example Imaging Center
+Services: office visit and evaluation
+Total Charges: $3,494.00

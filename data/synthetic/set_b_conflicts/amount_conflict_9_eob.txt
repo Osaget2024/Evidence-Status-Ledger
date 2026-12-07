@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: K-2009
+Date of Service: 04/06/2026
+Provider: Test Family Medicine
+Total Billed: $3,127.50

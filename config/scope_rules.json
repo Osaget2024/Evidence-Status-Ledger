@@ -1,0 +1,28 @@
+{
+  "_comment": "Static scope rules for the Escalation Guard (FR-10). Patterns are case-insensitive regular expressions. Change these only with a test run: tests/test_guard.py and scripts/evaluate.py use them.",
+  "allowed_request_types": ["extract_facts"],
+  "legal_opinion_patterns": [
+    "\\bworth (settling|pursuing|suing)\\b",
+    "\\b(is|are) (this|the|my|our) (case|claim)\\b.{0,30}\\bworth\\b",
+    "\\bvalue of (the|this|my|our) (case|claim)\\b",
+    "\\bsettlement (value|amount|range|offer|number)\\b",
+    "\\bshould (we|i|the client|she|he) (sue|settle|file|accept|reject|take)\\b",
+    "\\b(is|was|are|were) .{1,40}\\b(liable|negligent|at fault)\\b",
+    "\\blegal (advice|opinion|analysis)\\b",
+    "\\bchances? of (winning|success)\\b",
+    "\\bdemand (amount|figure)\\b",
+    "\\bhow much (is|can|should|will) .{0,40}(worth|recover|get)\\b",
+    "\\bpain and suffering (value|multiplier)\\b"
+  ],
+  "time_sensitive_patterns": [
+    "statute of limitations",
+    "\\bsubpoena",
+    "\\bcourt date\\b",
+    "\\bfiling deadline\\b",
+    "\\bhearing (date|is scheduled|scheduled)\\b",
+    "\\bsummons\\b",
+    "\\bserved with\\b",
+    "\\bresponse (is )?due\\b",
+    "\\bnotice of (claim|intent) deadline\\b"
+  ]
+}

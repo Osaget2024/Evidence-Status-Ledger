@@ -1,0 +1,8 @@
+Sample Orthopedics - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: V-3001
+Date of Service: 03/02/2026
+Provider: Sample Orthopedics
+Diagnosis: lumbar strain; contusion of left knee
+Treatment: physical therapy 2x weekly; ibuprofen 600 mg
+Follow-up: 03/30/2026

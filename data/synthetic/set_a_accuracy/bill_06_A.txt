@@ -1,0 +1,6 @@
+Sample Orthopedics - Billing Statement
+Invoice: V-2006
+Date of Service: 2026-02-28
+Provider: Sample Orthopedics
+Services: office visit and evaluation
+Amount Due: pending insurer review

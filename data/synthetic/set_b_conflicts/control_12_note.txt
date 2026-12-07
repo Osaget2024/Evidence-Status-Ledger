@@ -1,0 +1,7 @@
+Sample Orthopedics - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: K-2012
+Date of Service: 04/27/2026
+Provider: Sample Orthopedics
+Diagnosis: thoracic back pain; cervical sprain
+Treatment: ibuprofen 600 mg; physical therapy 2x weekly

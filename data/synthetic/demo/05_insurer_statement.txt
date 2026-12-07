@@ -1,0 +1,5 @@
+Example Insurance Co - Explanation of Benefits
+Claim No: I-5500
+Date of Service: 03/10/2026
+Provider: Example Imaging Center
+Total Billed: $2,010.00

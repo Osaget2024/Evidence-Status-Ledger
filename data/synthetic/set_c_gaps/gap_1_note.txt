@@ -1,0 +1,8 @@
+Example Imaging Center - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: G-2001
+Date of Service: 03/21/2026
+Provider: Example Imaging Center
+Diagnosis: whiplash-associated disorder; post-traumatic headache
+Treatment: physical therapy 2x weekly; home exercise program
+Follow-up: 04/18/2026

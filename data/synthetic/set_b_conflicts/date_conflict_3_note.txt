@@ -1,0 +1,7 @@
+Test Family Medicine - Clinic Note
+Patient: SAMPLE PATIENT A
+Visit No: K-2003
+Date of Service: 02/23/2026
+Provider: Test Family Medicine
+Diagnosis: thoracic back pain; whiplash-associated disorder
+Treatment: trigger point injection; home exercise program

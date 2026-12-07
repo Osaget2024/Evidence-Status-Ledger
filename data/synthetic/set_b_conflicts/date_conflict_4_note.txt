@@ -1,0 +1,7 @@
+Mock Neurology Clinic - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: K-2004
+Date of Service: 03/02/2026
+Provider: Mock Neurology Clinic
+Diagnosis: right shoulder sprain; post-traumatic headache
+Treatment: MRI lumbar spine; X-ray series

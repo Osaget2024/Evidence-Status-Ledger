@@ -1,0 +1,6 @@
+Sample Orthopedics - Billing Statement
+Invoice: V-3001
+Date of Service: 03/04/2026
+Provider: Sample Orthopedics
+Services: office visit and therapy evaluation
+Total Charges: $1,250.00

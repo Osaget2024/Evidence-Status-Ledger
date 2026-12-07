@@ -1,0 +1,6 @@
+Placeholder Pain Management Visit Summary
+Patient: SAMPLE PATIENT C
+Encounter No: V-2005
+Visit Date: February 19, 2026
+Facility: Placeholder Pain Management
+Plan: home exercise program; physical therapy 2x weekly

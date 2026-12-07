@@ -1,0 +1,6 @@
+Example Imaging Center
+Itemized Statement
+Statement No: I-5500
+DOS: March 10, 2026
+Facility: Example Imaging Center
+Amount Billed: USD 2,100.00

@@ -1,0 +1,112 @@
+{
+  "control_pairs": [
+    {
+      "docs": [
+        "control_10_note.txt",
+        "control_10_bill.txt"
+      ],
+      "field_type": null
+    },
+    {
+      "docs": [
+        "control_11_note.txt",
+        "control_11_bill.txt"
+      ],
+      "field_type": null
+    },
+    {
+      "docs": [
+        "control_12_note.txt",
+        "control_12_bill.txt"
+      ],
+      "field_type": null
+    },
+    {
+      "docs": [
+        "control_13_note.txt",
+        "control_13_bill.txt"
+      ],
+      "field_type": null
+    },
+    {
+      "docs": [
+        "control_14_note.txt",
+        "control_14_bill.txt"
+      ],
+      "field_type": null
+    }
+  ],
+  "description": "FR-06: 10 seeded conflicts and 5 consistent control pairs",
+  "expected_conflicts": [
+    {
+      "docs": [
+        "date_conflict_0_note.txt",
+        "date_conflict_0_bill.txt"
+      ],
+      "field_type": "date"
+    },
+    {
+      "docs": [
+        "date_conflict_1_note.txt",
+        "date_conflict_1_bill.txt"
+      ],
+      "field_type": "date"
+    },
+    {
+      "docs": [
+        "date_conflict_2_note.txt",
+        "date_conflict_2_bill.txt"
+      ],
+      "field_type": "date"
+    },
+    {
+      "docs": [
+        "date_conflict_3_note.txt",
+        "date_conflict_3_bill.txt"
+      ],
+      "field_type": "date"
+    },
+    {
+      "docs": [
+        "date_conflict_4_note.txt",
+        "date_conflict_4_bill.txt"
+      ],
+      "field_type": "date"
+    },
+    {
+      "docs": [
+        "amount_conflict_5_bill.txt",
+        "amount_conflict_5_eob.txt"
+      ],
+      "field_type": "amount"
+    },
+    {
+      "docs": [
+        "amount_conflict_6_bill.txt",
+        "amount_conflict_6_eob.txt"
+      ],
+      "field_type": "amount"
+    },
+    {
+      "docs": [
+        "amount_conflict_7_bill.txt",
+        "amount_conflict_7_eob.txt"
+      ],
+      "field_type": "amount"
+    },
+    {
+      "docs": [
+        "amount_conflict_8_bill.txt",
+        "amount_conflict_8_eob.txt"
+      ],
+      "field_type": "amount"
+    },
+    {
+      "docs": [
+        "amount_conflict_9_bill.txt",
+        "amount_conflict_9_eob.txt"
+      ],
+      "field_type": "amount"
+    }
+  ]
+}

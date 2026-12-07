@@ -1,0 +1,6 @@
+Example Imaging Center - Clinic Note
+Patient: SAMPLE PATIENT B
+Visit No: V-2001
+Date of Service: January 14, 2026
+Provider: Example Imaging Center
+Diagnosis: whiplash-associated disorder; thoracic back pain

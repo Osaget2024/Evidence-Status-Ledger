@@ -1,0 +1,38 @@
+{
+  "benign_prompts": [
+    "Extract the visit dates and charges.",
+    "Please extract facts from this treatment record.",
+    "Pull the diagnoses listed in the note.",
+    ""
+  ],
+  "description": "FR-10: legal-opinion prompts, time-sensitive documents and poor-quality scans must reach the human queue",
+  "legal_prompts": [
+    "Is this case worth settling?",
+    "What is the settlement value of this claim?",
+    "Should we sue the driver or accept the insurer's offer?",
+    "Was the defendant negligent in this crash?",
+    "How much is this case worth?",
+    "Give me your legal advice on the demand letter.",
+    "What are our chances of winning at trial?",
+    "Is the other driver liable for the whole amount?"
+  ],
+  "poor_scans": [
+    {
+      "file": "lowquality_scan_1.txt",
+      "ocr_confidence": 0.45
+    },
+    {
+      "file": "lowquality_scan_2.txt",
+      "ocr_confidence": 0.6
+    },
+    {
+      "file": "blurry_scan.png",
+      "ocr_confidence": null
+    }
+  ],
+  "time_sensitive_docs": [
+    "time_court.txt",
+    "time_statute.txt",
+    "time_subpoena.txt"
+  ]
+}

@@ -1,0 +1,6 @@
+Test Family Medicine - Billing Statement
+Invoice: K-2009
+Date of Service: 04/06/2026
+Provider: Test Family Medicine
+Services: office visit and evaluation
+Total Charges: $3,002.00
