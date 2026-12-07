@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1060" width="1180" height="1060" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" role="img" aria-label="Evidence-Status Ledger solution architecture: documents flow through intake, an escalation guard, one AI extraction step, a source validator and the fact ledger, with human review and attorney acceptance.">
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5565"/></marker></defs>
+<rect width="1180" height="1060" fill="#ffffff"/>
+<text x="590.0" y="46" text-anchor="middle" font-size="28" font-weight="700" fill="#1b2430">Evidence-Status Ledger: solution architecture</text>
+<text x="590.0" y="74" text-anchor="middle" font-size="15" fill="#4a5565">One constrained AI step, surrounded by deterministic checks and human decisions</text>
+<rect x="40" y="106" width="300" height="166" rx="10" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+<text x="56" y="132" font-size="14" font-weight="700" fill="#1b2430">Legend</text>
+<rect x="56" y="150" width="26" height="18" rx="4" fill="#ffe8cc" stroke="#d9822b" stroke-width="2"/>
+<text x="94" y="164" font-size="13.5" fill="#3a4656">AI component (the only one)</text>
+<rect x="56" y="180" width="26" height="18" rx="4" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="94" y="194" font-size="13.5" fill="#3a4656">Deterministic code, no AI</text>
+<rect x="56" y="210" width="26" height="18" rx="4" fill="#dff3e3" stroke="#3c9a5f" stroke-width="2"/>
+<text x="94" y="224" font-size="13.5" fill="#3a4656">Person decides / human queue</text>
+<line x1="56" y1="249" x2="82" y2="249" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<text x="94" y="254" font-size="13.5" fill="#3a4656">Data flow</text>
+<rect x="440" y="112" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Source documents</text>
+<text x="590.0" y="162" text-anchor="middle" font-size="13" fill="#3a4656">treatment records and bills</text>
+<text x="590.0" y="180" text-anchor="middle" font-size="13" fill="#3a4656">(synthetic data only)</text>
+<rect x="440" y="230" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="258" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Intake Service + Document Store</text>
+<text x="590.0" y="280" text-anchor="middle" font-size="13" fill="#3a4656">metadata · versions · duplicates linked</text>
+<text x="590.0" y="298" text-anchor="middle" font-size="13" fill="#3a4656">access checked before anything is stored</text>
+<rect x="440" y="348" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="376" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Escalation Guard</text>
+<text x="590.0" y="398" text-anchor="middle" font-size="13" fill="#3a4656">scope check before any model call</text>
+<text x="590.0" y="416" text-anchor="middle" font-size="13" fill="#3a4656">(no AI)</text>
+<rect x="440" y="466" width="300" height="84" rx="10" fill="#ffe8cc" stroke="#d9822b" stroke-width="3"/>
+<text x="590.0" y="494" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Extraction Service: the only AI step</text>
+<text x="590.0" y="516" text-anchor="middle" font-size="13" fill="#3a4656">strict schema · must cite a passage</text>
+<text x="590.0" y="534" text-anchor="middle" font-size="13" fill="#3a4656">may abstain · no tools · text in, data out</text>
+<rect x="440" y="584" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="612" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Source Validator</text>
+<text x="590.0" y="634" text-anchor="middle" font-size="13" fill="#3a4656">passage must exist in the stored text</text>
+<text x="590.0" y="652" text-anchor="middle" font-size="13" fill="#3a4656">and support the value (no AI)</text>
+<rect x="440" y="702" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="730" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Fact Ledger</text>
+<text x="590.0" y="752" text-anchor="middle" font-size="13" fill="#3a4656">one status per fact · versioned · write rules</text>
+<text x="590.0" y="770" text-anchor="middle" font-size="13" fill="#3a4656">AI can only create “Extracted” (no AI)</text>
+<rect x="440" y="820" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="590.0" y="848" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Chronology draft</text>
+<text x="590.0" y="870" text-anchor="middle" font-size="13" fill="#3a4656">template-built, no AI-written text</text>
+<text x="590.0" y="888" text-anchor="middle" font-size="13" fill="#3a4656">verified facts in main timeline</text>
+<line x1="590.0" y1="196" x2="590.0" y2="230" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<line x1="590.0" y1="314" x2="590.0" y2="348" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<line x1="590.0" y1="432" x2="590.0" y2="466" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<line x1="590.0" y1="550" x2="590.0" y2="584" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<line x1="590.0" y1="668" x2="590.0" y2="702" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<line x1="590.0" y1="786" x2="590.0" y2="820" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<text x="612" y="457" text-anchor="start" font-size="12.5" font-style="italic" fill="#4a5565">approved text only</text>
+<text x="612" y="575" text-anchor="start" font-size="12.5" font-style="italic" fill="#4a5565">candidate facts + passages</text>
+<text x="612" y="693" text-anchor="start" font-size="12.5" font-style="italic" fill="#4a5565">supported facts</text>
+<text x="612" y="811" text-anchor="start" font-size="12.5" font-style="italic" fill="#4a5565">reviewed facts only</text>
+<rect x="40" y="348" width="300" height="84" rx="10" fill="#dff3e3" stroke="#3c9a5f" stroke-width="2"/>
+<text x="190.0" y="376" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Human queue</text>
+<text x="190.0" y="398" text-anchor="middle" font-size="13" fill="#3a4656">legal opinion · deadline letter</text>
+<text x="190.0" y="416" text-anchor="middle" font-size="13" fill="#3a4656">poor scan: a person handles it</text>
+<line x1="440" y1="390.0" x2="340" y2="390.0" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<text x="390" y="382.0" text-anchor="middle" font-size="12.5" font-style="italic" fill="#4a5565">out of scope</text>
+<rect x="40" y="584" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="190.0" y="612" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Discarded and logged</text>
+<text x="190.0" y="634" text-anchor="middle" font-size="13" fill="#3a4656">invented or unsupported passages</text>
+<text x="190.0" y="652" text-anchor="middle" font-size="13" fill="#3a4656">never reach the ledger</text>
+<line x1="440" y1="626.0" x2="340" y2="626.0" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<text x="390" y="618.0" text-anchor="middle" font-size="12.5" font-style="italic" fill="#4a5565">rejected</text>
+<rect x="40" y="702" width="300" height="84" rx="10" fill="#eef2f7" stroke="#7b8ba1" stroke-width="2"/>
+<text x="190.0" y="730" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Conflict and Gap Detector</text>
+<text x="190.0" y="752" text-anchor="middle" font-size="13" fill="#3a4656">rule-based; the only writer of</text>
+<text x="190.0" y="770" text-anchor="middle" font-size="13" fill="#3a4656">“Conflicting”; flags missing records</text>
+<line x1="340" y1="744.0" x2="440" y2="744.0" stroke="#4a5565" stroke-width="2.2" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="390" y="736.0" text-anchor="middle" font-size="12.5" font-style="italic" fill="#4a5565">flags</text>
+<rect x="840" y="702" width="300" height="84" rx="10" fill="#dff3e3" stroke="#3c9a5f" stroke-width="2"/>
+<text x="990.0" y="730" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Review Workbench</text>
+<text x="990.0" y="752" text-anchor="middle" font-size="13" fill="#3a4656">paralegal verifies, corrects, rejects;</text>
+<text x="990.0" y="770" text-anchor="middle" font-size="13" fill="#3a4656">source passage must be opened first</text>
+<line x1="740" y1="744.0" x2="840" y2="744.0" stroke="#4a5565" stroke-width="2.2" marker-start="url(#head)" marker-end="url(#head)"/>
+<text x="790" y="736.0" text-anchor="middle" font-size="12.5" font-style="italic" fill="#4a5565">review</text>
+<rect x="840" y="820" width="300" height="84" rx="10" fill="#dff3e3" stroke="#3c9a5f" stroke-width="2"/>
+<text x="990.0" y="848" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Attorney</text>
+<text x="990.0" y="870" text-anchor="middle" font-size="13" fill="#3a4656">accepts the chronology draft;</text>
+<text x="990.0" y="888" text-anchor="middle" font-size="13" fill="#3a4656">only role that records conclusions</text>
+<line x1="740" y1="862.0" x2="840" y2="862.0" stroke="#4a5565" stroke-width="2.2" marker-end="url(#head)"/>
+<text x="790" y="854.0" text-anchor="middle" font-size="12.5" font-style="italic" fill="#4a5565">accept</text>
+<rect x="40" y="948" width="1100" height="62" rx="10" fill="#fffdf5" stroke="#9a8a4f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="590.0" y="975" text-anchor="middle" font-size="17" font-weight="700" fill="#1b2430">Hash-chained Audit Log (append-only)</text>
+<text x="590.0" y="996" text-anchor="middle" font-size="13" fill="#3a4656">every component writes to it: intake, scope decisions, rejections, status changes, reviews, acceptances</text>
+</svg>

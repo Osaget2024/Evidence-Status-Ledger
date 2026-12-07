@@ -1,0 +1,13 @@
+# Project metadata only. The prototype is meant to be run from a clone of the repository
+# (`python -m ledger ...`); it reads config/ and data/ relative to the checkout and is not packaged for pip.
+[project]
+name = "evidence-status-ledger"
+version = "1.0.0"
+description = "AI proposes source-linked facts; a human decides which ones count. CEN 4010 final project prototype."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []          # standard library only
+
+[project.optional-dependencies]
+pdf = ["pypdf"]            # optional: read text from PDFs (untested in this repository)
