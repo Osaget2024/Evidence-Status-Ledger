@@ -7,7 +7,7 @@ Final Project
 In a personal-injury case, facts pour in from everywhere (medical bills, treatment notes, intake forms) and it quickly becomes impossible to tell verified evidence from an unverified claim. The Evidence-Status Ledger tracks where every fact came from and how far it has been vetted. A fact enters as a *client allegation* or *extracted* by AI; only a person can make it *verified*; the system can mark it *conflicting*; a reviewer can *reject* it; and only an attorney can record an *attorney conclusion*.
 
 Course: CEN 4010 Principles of Software Engineering · Final Project · Author: Ostinson Saget
-Repository: <https://github.com/Osaget2024/Evidence-Status-Ledger> · Demo video (brief): `<add link after recording>`
+Repository: <https://github.com/Osaget2024/Evidence-Status-Ledger> · Demo video (brief): `[<add link after recording>`](https://drive.google.com/file/d/1v2C5HB478ZHP909hbgDIYAgYepQy-QeV/view?usp=vids_web)
 
 ## How to run it (about 2 minutes)
 
